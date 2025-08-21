@@ -1,0 +1,14 @@
+# Voice Bot Dependencies
+numpy>=1.21.0
+sounddevice>=0.4.6
+pygame>=2.5.2
+webrtcvad>=2.0.10
+faster-whisper>=0.10.0
+
+# LLM Integration
+groq>=0.4.1
+python-dotenv>=1.0.0
+
+# Logging and utilities
+pathlib2>=2.3.7
+opuslib
